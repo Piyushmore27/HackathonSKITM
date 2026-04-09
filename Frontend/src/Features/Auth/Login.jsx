@@ -55,7 +55,7 @@ const Login = () => {
                 Continue with GitHub
               </button>
 
-              <p className="text-gray-500 text-sm mt-6">
+              <p className="text-gray-600 text-sm mt-6">
                 Needs permissions: repo • workflow • read:user
               </p>
             </div>
