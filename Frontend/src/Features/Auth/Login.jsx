@@ -4,12 +4,12 @@ const Login = () => {
   return (
     <>
       <div className="min-h-screen bg-[#050816] flex items-center justify-center px-6">
-        <div className="form-container w-[1000px] h-[500px] flex rounded-3xl overflow-hidden border border-white/10 shadow-2xl bg-white/5 backdrop-blur-xl">
+        <div className="form-container w-[800px] h-[400px] flex rounded-3xl overflow-hidden border border-white/10 shadow-2xl bg-white/5 backdrop-blur-xl">
           <div className="left w-1/2 relative bg-white/5 backdrop-blur-2xl border-r border-white/10 flex flex-col justify-center px-14">
             <div className="absolute inset-0 bg-gradient-to-br from-green-500/10 via-transparent to-transparent"></div>
 
             <div className="relative z-10">
-              <h1 className="text-4xl font-medium text-emerald-5`00">Devnex</h1>
+              <h1 className="text-4xl font-medium text-emerald-400">Devnex</h1>
               <p className="text-gray-400 mt-6 text-lg leading-8">
                 Browser IDE with AI assistant, bug scanner, CI/CD monitor and PR
                 review — all in one place.
@@ -30,20 +30,20 @@ const Login = () => {
           </div>
 
           <div className="right w-1/2 flex items-center justify-center bg-[#0a0f1f]">
-            <div className="w-[80%] max-w-md text-center flex flex-col gap-5">
+            <div className="w-[80%] max-w-md text-center flex flex-col ">
               <div className=" title">
-                <h1 className="text-5xl font-bold text-white leading-tight">
+                <h1 className="text-4xl font-bold text-white leading-tight">
                   Code smarter.
                 </h1>
-                <span className="text-green-400 text-4xl font-bold ">
+                <span className="text-green-400 text-3xl font-bold ">
                   Ship faster.
                 </span>
               </div>
-              <div className="mb-1 mt-10">
-                <h2 className="text-2xl font-bold text-white">
+              <div className="mb-5 mt-10">
+                <h2 className="text-1xl font-bold text-white">
                   Continue with GitHub
                 </h2>
-                <p className="text-gray-400 mt-3 text-sm">
+                <p className="text-gray-400 mt-1 text-sm">
                   Secure login with your GitHub account
                 </p>
               </div>
